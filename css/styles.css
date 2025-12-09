@@ -43,11 +43,23 @@ body {
   width: 32.7rem;
 }
 
+@media (width >= 768px) {
+  .card {
+    width: 38.4rem;
+  }
+}
+
 .card .container {
   display: flex;
   flex-direction: column;
   gap: 2.4rem;
   margin: 2.4rem;
+}
+
+@media (width >= 768px) {
+  .card .container {
+    margin: 4rem;
+  }
 }
 
 .card .profile-picture {
