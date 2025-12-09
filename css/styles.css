@@ -1,0 +1,121 @@
+:root {
+  --grey-900: #141414;
+  --grey-800: #1f1f1f;
+  --grey-700: #333333;
+  --white: #ffffff;
+  --green: #c4f82a;
+  --text-preset-1: 2.4rem;
+  --text-preset-2: 1.4rem;
+}
+
+@font-face {
+  font-family: 'Inter-Bold';
+  src: url(../assets/fonts/static/Inter-Bold.ttf);
+}
+
+@font-face {
+  font-family: 'Inter-Regular';
+  src: url(../assets/fonts/static/Inter-Regular.ttf);
+}
+
+@font-face {
+  font-family: 'Inter-SemiBold';
+  src: url(../assets/fonts/static/Inter-SemiBold.ttf);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background-color: var(--grey-900);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: var(--grey-800);
+  color: var(--white);
+  border-radius: 1.2rem;
+  width: 32.7rem;
+}
+
+.card .container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin: 2.4rem;
+}
+
+.card .profile-picture {
+  display: flex;
+  justify-content: center;
+}
+
+.card img {
+  width: 8.8rem;
+  height: 8.8rem;
+  border-radius: 99.9rem;
+}
+
+.card .name-location {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card .author-name {
+  margin: 0;
+  font-size: var(--text-preset-1);
+  font-family: 'Inter-Bold';
+  line-height: 150%;
+  text-align: center;
+}
+
+.card .author-location {
+  color: var(--green);
+  font-size: var(--text-preset-2);
+  margin: 0;
+  font-family: 'Inter-Bold';
+  line-height: 150%;
+  text-align: center;
+}
+
+.card .bio {
+  font-size: var(--text-preset-2);
+  margin: 0;
+  font-family: 'Inter-Regular';
+  line-height: 150%;
+  text-align: center;
+}
+
+.card .links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  text-align: center;
+}
+
+.card .links .social-links {
+  background-color: var(--grey-700);
+  color: var(--white);
+  border-radius: 0.8rem;
+  font-size: var(--text-preset-2);
+  font-family: 'Inter-Bold';
+  line-height: 150%;
+  text-decoration: none;
+  padding: 1.2rem;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: var(--white);
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
